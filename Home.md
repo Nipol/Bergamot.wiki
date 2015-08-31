@@ -6,7 +6,7 @@ Git 기반의 Wiki Engine을 만드는데 있어서, 필요한 기술내역을 �
 필요한 기능 정리
 ------------
 
-1. 사용자 권한 관리
+1. [사용자 권한 관리](/Nipol/Bergamot/wiki/Authentication)
 2. Github Flavored Markdown 작성, 편집
 3. 파일 업로드
 4. 수정 이력
