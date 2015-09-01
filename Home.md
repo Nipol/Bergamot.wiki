@@ -3,6 +3,8 @@ Welcome
 
 Git 기반의 Wiki Engine을 만드는데 있어서, 필요한 기술내역을 정리한다.
 
+[작동에 관한 구술설명](/Nipol/Bergamot/wiki/Procedure)
+
 필요한 기능 정리
 ------------
 
